@@ -20,6 +20,6 @@ try:
         file.write(f"{count}. {text}\n")
 
   print(f"Saved {count} headlines to headlines.txt")
-
+git push -u origin main
 except requests.RequestException as e:
   print("Failed to fetch page:", e)
