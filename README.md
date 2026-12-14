@@ -14,4 +14,4 @@ This project is a Python web scraper built for **Elevate Labs – Python Develop
 task3/
 ├── scraper.py
 ├── headlines.txt
-└── README.md#
+└── README.md#"# elevate-labs-task3-web-scraper." 
